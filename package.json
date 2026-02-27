@@ -11,9 +11,19 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "dotenv": "^17.3.1",
     "ejs": "^4.0.1",
     "express": "^5.2.1",
+    "method-override": "^3.0.0",
     "mongoose": "^9.2.1",
     "nodemon": "^3.1.13"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samira847/web-dash.git"
+  },
+  "bugs": {
+    "url": "https://github.com/samira847/web-dash/issues"
+  },
+  "homepage": "https://github.com/samira847/web-dash#readme"
 }
